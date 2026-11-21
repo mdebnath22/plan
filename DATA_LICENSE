@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This applies to all newly introduced data released alongside this paper:
+  - the three custom, human-verified non-IPC planning domains (Appendix E)
+  - the per-instance experiment logs (predicted difficulty scores, true
+    optimal plan lengths n*, model responses, plan-validity verdicts) for
+    every experiment reported in the paper, including the Claude
+    cross-model replication (Section 6.4 / Appendix C)
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The seven IPC (International Planning Competition) domains used elsewhere in
+this paper (Blocksworld, Logistics, Depot, Rovers, Satellite,
+Mystery-Blocksworld, and related variants) are NOT covered by this license:
+they are pre-existing, publicly available benchmark domains from the IPC and
+retain their own original terms; this paper only cites and reuses them.
