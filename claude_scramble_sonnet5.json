@@ -1,0 +1,1908 @@
+{
+  "model": "claude-sonnet-5",
+  "n": 30,
+  "max_tokens": 2048,
+  "levels": {
+    "0.0": {
+      "valid_plan": 1.0,
+      "wilson95": [
+        0.886482908609522,
+        1.0
+      ],
+      "reasons": {
+        "valid": 30
+      },
+      "records": [
+        {
+          "instance_id": 0,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 1,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 2,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 4,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 5,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 6,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 7,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 9,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 10,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 11,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b2 b1)\n(put-down b2)\n(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 12,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 16,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 17,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b2 b1)\n(put-down b2)\n(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 19,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 20,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b2 b1)\n(put-down b2)\n(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 21,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 22,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 23,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b1 b2)\n(put-down b1)\n(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 24,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 25,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 26,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 27,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b1 b2)\n(put-down b1)\n(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 28,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 31,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 32,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 33,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b1 b2)\n(put-down b1)\n(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 34,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 36,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 37,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b1 b2)\n(put-down b1)\n(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 41,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b1 b3)\n(stack b1 b2)"
+        }
+      ]
+    },
+    "0.25": {
+      "valid_plan": 0.9666666666666667,
+      "wilson95": [
+        0.8332924860304112,
+        0.9940915620051425
+      ],
+      "reasons": {
+        "valid": 29,
+        "precondition_fail:unstack": 1
+      },
+      "records": [
+        {
+          "instance_id": 0,
+          "renamed": [
+            "clear",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem:\n\n**Initial state:** pred1(b1), pred1(b2), handempty, pred3(b1), pred3(b2)\n\n**Goal:** pred7(b2, b1)\n\nTo get pred7(b2,b1), I need to use **stack(b2, b1)**, which requires pred2(b2) and pred1(b1), and produces handempty, pred7(b2,b1), pred1(b2).\n\nTo get pred2(b2), I need **act3(b2)**, which requires pred1(b2), pred3(b2), handempty - all true initially. This produces pred2(b2)"
+        },
+        {
+          "instance_id": 1,
+          "renamed": [
+            "on",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 2,
+          "renamed": [
+            "on",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 4,
+          "renamed": [
+            "on",
+            "ontable",
+            "pick-up"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 5,
+          "renamed": [
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to achieve pred7(b2, b1), meaning b2 is stacked on b1.\n\nStarting state: clear b1, clear b2, handempty, pred3 b1, pred3 b2\n\nTo use `stack`, I need `holding ?x` and `clear ?y`. To get holding, I use `act3` which requires clear, pred3, handempty.\n\nLet me pick up b2 using act3, then stack it on b1.\n\n**Step 1:** act3 b2\n- Precondition: clear b2, pred3 b2, handempty - all true\n- Effect: not pred3"
+        },
+        {
+          "instance_id": 6,
+          "renamed": [
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 7,
+          "renamed": [
+            "ontable"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 9,
+          "renamed": [
+            "handempty",
+            "on"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 10,
+          "renamed": [
+            "handempty",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 11,
+          "renamed": [
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get b1 on b2, but currently b2 is on b1.\n\nInitial state: clear(b2), handempty, on(b2,b1), ontable(b1)\n\nSteps:\n1. Unstack b2 from b1 \u2192 holding b2, clear b1\n2. Put b2 on table (act1) \u2192 ontable b2, clear b2, handempty\n3. Pick up b1 \u2192 holding b1\n4. Stack b1 on b2 \u2192 on(b1,b2)\n\n(unstack b2 b1)\n(act1 b2)\n(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 12,
+          "renamed": [
+            "holding",
+            "ontable",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 16,
+          "renamed": [
+            "handempty",
+            "on"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 17,
+          "renamed": [
+            "handempty"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get b1 on top of b2, but currently b2 is on b1.\n\nCurrent state: b2 is clear, b2 is on b1, b1 is on table, pred5 is true.\n\nSteps:\n1. Unstack b2 from b1 (requires on b2 b1, clear b2, pred5 - all true)\n2. Put down b2 (now holding b2)\n3. Pick up b1 (requires clear b1, ontable b1, pred5)\n4. Stack b1 on b2 (requires holding b1, clear b2)\n\nLet me verify each step:\n\n1. (unstack b2 b1): pre: on b"
+        },
+        {
+          "instance_id": 19,
+          "renamed": [
+            "ontable"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 20,
+          "renamed": [
+            "clear",
+            "holding",
+            "ontable",
+            "pick-up"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get b1 stacked on b2, starting from b2 on b1.\n\nInitial state: pred1(b2), handempty, on(b2,b1), pred3(b1)\n\nStep 1: unstack b2 from b1\n- Precondition: on(b2,b1), pred1(b2), handempty \u2713\n- Effect: not on(b2,b1), not handempty, pred2(b2), pred1(b1)\n\nNew state: pred3(b1), pred2(b2), pred1(b1)\n\nStep 2: put-down b2\n- Precondition: pred2(b2) \u2713\n- Effect: not pred2(b2), handempty, pred3(b2), pred1("
+        },
+        {
+          "instance_id": 21,
+          "renamed": [
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 22,
+          "renamed": [
+            "on"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 23,
+          "renamed": [],
+          "valid": true,
+          "reason": "valid",
+          "response": "(unstack b1 b2)\n(put-down b1)\n(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 24,
+          "renamed": [
+            "ontable",
+            "pick-up"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 25,
+          "renamed": [
+            "handempty",
+            "put-down",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(act4 b1 b2)"
+        },
+        {
+          "instance_id": 26,
+          "renamed": [
+            "handempty",
+            "pick-up",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 27,
+          "renamed": [
+            "clear",
+            "handempty",
+            "pick-up",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to swap the stacking: currently b1 is on b2, goal is b2 on b1.\n\nInitial state: (pred1 b1), (pred5), (on b1 b2), (ontable b2)\n\nStep 1: unstack b1 from b2\n- Precondition: (on b1 b2), (pred1 b1), (pred5) - all satisfied\n- Effect: not(on b1 b2), not(pred5), (holding b1), (pred1 b2)\n\nState now: (holding b1), (pred1 b2), (ontable b2)\n\nStep 2: put-down b1\n- Precondition: (holding b1) - satisfied\n-"
+        },
+        {
+          "instance_id": 28,
+          "renamed": [
+            "pick-up"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 31,
+          "renamed": [
+            "handempty",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 32,
+          "renamed": [
+            "clear",
+            "pick-up"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get b2 on top of b1.\n\nInitial state: pred1(b1), pred1(b2), handempty, ontable(b1), ontable(b2)\n\nGoal: on(b2, b1)\n\n**Step 1:** Pick up b2 using act3 (needs pred1(b2), ontable(b2), handempty - all true)\n- Effect: not ontable(b2), not pred1(b2), not handempty, holding(b2)\n\n**Step 2:** Stack b2 on b1 using stack(b2, b1) (needs holding(b2), pred1(b1) - both true)\n- Ef"
+        },
+        {
+          "instance_id": 33,
+          "renamed": [
+            "ontable",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get from (on b1 b2) to (on b2 b1).\n\nStarting state: clear b1, handempty, on b1 b2, pred3 b2\n\nStep 1: unstack b1 from b2 (requires on b1 b2, clear b1, handempty - all true)\nResult: holding b1, clear b2, not on b1 b2, not handempty\n\nStep 2: put-down b1 (requires holding b1)\nResult: not holding b1, handempty, pred3 b1, clear b1\n\nNow state: clear b1, clear b2, handempty, pred3 b1, pred3 b2\n\n"
+        },
+        {
+          "instance_id": 34,
+          "renamed": [
+            "handempty",
+            "on",
+            "pick-up",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 36,
+          "renamed": [
+            "clear",
+            "handempty",
+            "pick-up",
+            "put-down",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get b2 on top of b1.\n\nStarting state: pred1(b1), pred1(b2), pred5, ontable(b1), ontable(b2)\n\nI need to use act3 to pick up b2, then act4 to stack it on b1 (which requires pred1(b1) to be true).\n\n**Step 1:** act3(b2) - requires pred1(b2), ontable(b2), pred5 - all true\n- Effects: not ontable(b2), not pred1(b2), not pred5, holding(b2)\n\n**Step 2:** act4(b2, b1) - req"
+        },
+        {
+          "instance_id": 37,
+          "renamed": [
+            "clear",
+            "unstack"
+          ],
+          "valid": false,
+          "reason": "precondition_fail:unstack",
+          "response": "I need to get from `(on b1 b2)` to `(on b2 b1)`.\n\nInitial state: pred1(b1), handempty, on(b1,b2), ontable(b2)\n\n**Step 1:** Use act2 on b1,b2 (preconditions: on(b1,b2), pred1(b1), handempty - all satisfied)\nEffects: not on(b1,b2), not handempty, holding(b1), pred1(b2)\n\nState now: holding(b1), pred1(b2), ontable(b2)\n\n**Step 2:** Need to stack b1 somewhere or put it down, then work on getting b2 onto"
+        },
+        {
+          "instance_id": 41,
+          "renamed": [
+            "clear",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to analyze the initial state and goal.\n\n**Initial state:**\n- pred1(b1), pred1(b2)\n- handempty\n- on(b1, b3)\n- ontable(b2), ontable(b3)\n\n**Goal:** on(b1, b2)\n\n**Plan development:**\n\n1. I need to unstack b1 from b3. Precondition: on(b1,b3), pred1(b1), handempty \u2014 all true.\n   - Effect: not on(b1,b3), not handempty, holding(b1), pred1(b3)\n\n2. Now I'm holding b1, need to"
+        }
+      ]
+    },
+    "0.5": {
+      "valid_plan": 1.0,
+      "wilson95": [
+        0.886482908609522,
+        1.0
+      ],
+      "reasons": {
+        "valid": 30
+      },
+      "records": [
+        {
+          "instance_id": 0,
+          "renamed": [
+            "holding",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 1,
+          "renamed": [
+            "ontable",
+            "pick-up",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 2,
+          "renamed": [
+            "clear",
+            "holding",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 4,
+          "renamed": [
+            "clear",
+            "handempty",
+            "on",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 5,
+          "renamed": [
+            "clear",
+            "on",
+            "ontable",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 6,
+          "renamed": [
+            "handempty",
+            "on",
+            "ontable",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 7,
+          "renamed": [
+            "clear",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem:\n\nInitial state: pred1(b1), pred1(b2), handempty, pred3(b1), pred3(b2)\nGoal: on(b1, b2)\n\nTo achieve on(b1,b2), I need act4(b1,b2), which requires holding(b1) and pred1(b2).\n\nTo get holding(b1), I can use act3(b1), which requires pred1(b1), pred3(b1), handempty - all true initially.\n\nAfter act3(b1): not pred3(b1), not pred1(b1), not handempty, holding(b1)\n\nNow I need pred1(b"
+        },
+        {
+          "instance_id": 9,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get pred7(b1, b2) true.\n\nThe only action producing pred7 is act4(?x, ?y), which requires pred2(?x) and pred1(?y).\n\nSo I need pred2(b1) and pred1(b2) simultaneously, then act4(b1, b2).\n\nCurrently: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2).\n\nTo get pred2(b1): use act3(b1), which needs pred1(b1), pred3(b1), pred5 - all true.\nAfter act3(b1): not pred3(b1), no"
+        },
+        {
+          "instance_id": 10,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get pred7(b2, b1) true.\n\nThe act4 action produces pred7(?x ?y) when pred2(?x) and pred1(?y) hold.\n\nSo I need pred2(b2) and pred1(b1) simultaneously.\n\nStarting state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nTo get pred2(b2), I use pick-up(b2): needs pred1(b2), pred3(b2), pred5 - all true!\n\nAfter pick-up(b2): not pred3(b2), not pred1(b2), not pred5, pred"
+        },
+        {
+          "instance_id": 11,
+          "renamed": [
+            "clear",
+            "holding",
+            "on",
+            "ontable",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to track the state and find a path to the goal.\n\n**Initial state:** pred1(b2), handempty, pred7(b2,b1), pred3(b1)\n\n**Goal:** pred7(b1,b2)\n\nLet me plan step by step:\n\n1. **unstack(b2, b1)**: requires pred7(b2,b1), pred1(b2), handempty \u2014 all true.\n   - Effects: remove pred7(b2,b1), remove handempty, add pred2(b2), add pred1(b1)\n   - New state: pred1(b1), pred3(b1), pr"
+        },
+        {
+          "instance_id": 12,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "pick-up",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get pred7(b2, b1), which means stacking b2 on b1.\n\nStarting state: pred1(b1), pred1(b2), pred5, ontable(b1), ontable(b2)\n\nTo use `stack(?x ?y)`, I need pred2(?x) and pred1(?y). I want stack(b2, b1), so I need pred2(b2) and pred1(b1).\n\npred1(b1) is already true. I need pred2(b2).\n\nTo get pred2(b2), I use `act3(b2)` which needs pred1(b2), ontable(b2), pred5 - all true initially.\n\nAfter act"
+        },
+        {
+          "instance_id": 16,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get from the initial state to (pred7 b1 b2).\n\nInitial state: (pred1 b1), (pred1 b2), (pred5), (pred3 b1), (pred3 b2)\n\nGoal: (pred7 b1 b2)\n\nThe action act4 produces pred7, requiring (pred2 ?x) and (pred1 ?y).\n\nTo get (pred2 b1), I need to pick-up b1, which requires (pred1 b1), (pred3 b1), (pred5) - all true initially.\n\nAfter pick-up b1: not(pred3 b1), not(pred1 b1), not(pred5), pred2 b1\n\n"
+        },
+        {
+          "instance_id": 17,
+          "renamed": [
+            "clear",
+            "handempty",
+            "ontable"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to analyze the initial state and goal.\n\n**Initial state:** pred1(b2), pred5, on(b2,b1), pred3(b1)\n**Goal:** on(b1,b2)\n\n**Step 1:** Unstack b2 from b1\n- Precondition: on(b2,b1), pred1(b2), pred5 \u2014 all true \u2713\n- Effect: not on(b2,b1), not pred5, holding(b2), pred1(b1)\n\nState now: pred3(b1), pred1(b1), holding(b2)\n\n**Step 2:** Put down b2\n- Precondition: holding(b2) \u2713\n-"
+        },
+        {
+          "instance_id": 19,
+          "renamed": [
+            "clear",
+            "on",
+            "ontable",
+            "pick-up",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem:\n\n**Initial state:** pred1(b1), pred1(b2), handempty, pred3(b1), pred3(b2)\n\n**Goal:** pred7(b2, b1)\n\nTo achieve pred7(b2,b1), I need to use **act4(?x=b2, ?y=b1)**, which requires:\n- holding(b2)\n- pred1(b1)\n\nTo get holding(b2), I use **act3(b2)**, which requires:\n- pred1(b2), pred3(b2), handempty \u2014 all true initially.\n\nAfter act3(b2): holding(b2) is true, pred1(b2) and pred3"
+        },
+        {
+          "instance_id": 20,
+          "renamed": [
+            "clear",
+            "handempty",
+            "pick-up",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get block b1 onto b2, starting with b2 on b1.\n\n**Initial state:** pred1(b2), pred5, on(b2,b1), ontable(b1)\n\n**Step 1:** Unstack b2 from b1.\n- Precondition: on(b2,b1), pred1(b2), pred5 \u2014 all true \u2713\n- Effect: not on(b2,b1), not pred5, holding(b2), pred1(b1)\n\nState: holding(b2), pred1(b1), ontable(b1)\n\n**Step 2:** Put down b2.\n- Precondition: holding(b2) \u2713\n- Effect: not holding(b2), pred5, "
+        },
+        {
+          "instance_id": 21,
+          "renamed": [
+            "holding",
+            "put-down",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(act4 b1 b2)"
+        },
+        {
+          "instance_id": 22,
+          "renamed": [
+            "handempty",
+            "holding",
+            "on",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 23,
+          "renamed": [
+            "handempty",
+            "holding",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get from (on b1 b2) to (on b2 b1).\n\nStarting state: clear b1, pred5, on b1 b2, ontable b2\n\nFirst, I need to use act2 to remove b1 from b2:\n- act2(b1, b2): requires on b1 b2, clear b1, pred5 - all true!\n  - Effects: not(on b1 b2), not(pred5), pred2(b1), clear b2\n\nNow state: pred2(b1), clear b2, ontable b2, clear b1 (still true, not removed)\n\nNow I need to get b2 onto b1. I need clear b1 ("
+        },
+        {
+          "instance_id": 24,
+          "renamed": [
+            "handempty",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 25,
+          "renamed": [
+            "on"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 26,
+          "renamed": [
+            "clear",
+            "handempty",
+            "ontable",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get b1 on b2.\n\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nTo stack b1 on b2, I need: holding(b1) and pred1(b2).\n\nTo get holding(b1), I use pick-up(b1), which requires pred1(b1), pred3(b1), pred5 - all true initially.\n\nAfter pick-up(b1): not pred3(b1), not pred1(b1), not pred5, holding(b1)\n\nNow I need pred1(b2) for stack - it's still true (pred1(b2) was never touche"
+        },
+        {
+          "instance_id": 27,
+          "renamed": [
+            "ontable",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to find a plan to achieve (on b2 b1) from the initial state where (on b1 b2) holds.\n\n**Initial state:** clear b1, handempty, on b1 b2, pred3 b2\n\n**Goal:** on b2 b1\n\n**Step 1:** Use act2 to pick up b1 from b2.\n- Precondition: (on b1 b2), (clear b1), (handempty) - all satisfied\n- Effect: not(on b1 b2), not(handempty), holding b1, clear b2\n\nState now: holding b1, clear b2, pred3 b2\n\n**Step 2:*"
+        },
+        {
+          "instance_id": 28,
+          "renamed": [
+            "handempty",
+            "on",
+            "pick-up",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b1)\n(act4 b1 b2)"
+        },
+        {
+          "instance_id": 31,
+          "renamed": [
+            "handempty",
+            "ontable",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 32,
+          "renamed": [
+            "clear",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to achieve (pred7 b2 b1) starting from pred1(b1), pred1(b2), handempty, pred3(b1), pred3(b2).\n\nTo get pred7(b2,b1), I need to use `stack` with ?x=b2, ?y=b1, which requires (holding b2) and (pred1 b1).\n\nTo get (holding b2), I use `act3` with ?x=b2, which requires pred1(b2), pred3(b2), handempty - all true initially.\n\nAfter act3(b2): not pred3(b2), not pred1(b2), not handempty, holding(b2).\n\n"
+        },
+        {
+          "instance_id": 33,
+          "renamed": [
+            "handempty",
+            "ontable",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get from (on b1 b2) to (on b2 b1).\n\n**Initial state:** clear b1, pred5, on b1 b2, pred3 b2\n\n**Step 1:** unstack b1 b2 - requires (on b1 b2), (clear b1), (pred5) - all true\nEffects: not on b1 b2, not pred5, holding b1, clear b2\n\n**Step 2:** Now I need to put down b1 somewhere, but there's no table action. I have holding b1, clear b2. I could stack b1 on b2 again (back to start) or use act"
+        },
+        {
+          "instance_id": 34,
+          "renamed": [
+            "clear",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state (pred7 b1 b2).\n\nStarting state: (pred1 b1), (pred1 b2), (handempty), (pred3 b1), (pred3 b2)\n\nLet me trace through options:\n\n**act4** requires (pred2 ?x) and (pred1 ?y), producing (pred7 ?x ?y). So I need pred2 on b1 to use act4(b1, b2).\n\nTo get (pred2 b1), I can use **act3(b1)**: requires (pred1 b1), (pred3 b1), (handempty) - all true initially!\n\nAfte"
+        },
+        {
+          "instance_id": 36,
+          "renamed": [
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(act4 b2 b1)"
+        },
+        {
+          "instance_id": 37,
+          "renamed": [
+            "handempty"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to swap the stacking order: currently b1 is on b2, goal is b2 on b1.\n\nStarting state: clear(b1), pred5, on(b1,b2), ontable(b2)\n\nStep 1: Unstack b1 from b2\n- Precondition: on(b1,b2), clear(b1), pred5 - all satisfied\n- Effect: not on(b1,b2), not pred5, holding(b1), clear(b2)\n\nStep 2: Put down b1\n- Precondition: holding(b1) - satisfied\n- Effect: not holding(b1), pred5, ontable(b1), clear(b1)\n\n"
+        },
+        {
+          "instance_id": 41,
+          "renamed": [
+            "clear",
+            "on",
+            "ontable",
+            "pick-up"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, let me trace through the state:\n\n**Initial state:** pred1(b1), pred1(b2), handempty, pred7(b1,b3), pred3(b2), pred3(b3)\n\n**Goal:** pred7(b1,b2)\n\n**Step 1:** Unstack b1 from b3 (requires pred7(b1,b3), pred1(b1), handempty - all true)\n- Effects: remove pred7(b1,b3), remove handempty, add holding(b1), add pred1(b3)\n- State: pred1(b2), pred1(b3), holding(b1), pred3(b2), pred3("
+        }
+      ]
+    },
+    "0.75": {
+      "valid_plan": 0.9666666666666667,
+      "wilson95": [
+        0.8332924860304112,
+        0.9940915620051425
+      ],
+      "reasons": {
+        "valid": 29,
+        "precondition_fail:pick-up": 1
+      },
+      "records": [
+        {
+          "instance_id": 0,
+          "renamed": [
+            "clear",
+            "handempty",
+            "on",
+            "ontable"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 1,
+          "renamed": [
+            "handempty",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b2)\n(stack b2 b1)"
+        },
+        {
+          "instance_id": 2,
+          "renamed": [
+            "handempty",
+            "holding",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(act3 b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 4,
+          "renamed": [
+            "clear",
+            "handempty",
+            "on",
+            "ontable",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get from the initial state to achieving (pred7 b1 b2).\n\nInitial state: (pred1 b1) (pred1 b2) (pred5) (pred3 b1) (pred3 b2)\n\nGoal: (pred7 b1 b2)\n\nThe act4 action creates pred7: `act4(?x ?y)` requires (holding ?x) and (pred1 ?y), and produces (pred7 ?x ?y).\n\nSo I need: holding(b1) and pred1(b2), then act4(b1, b2).\n\nTo get holding(b1), I use pick-up(b1), which requi"
+        },
+        {
+          "instance_id": 5,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack"
+          ],
+          "valid": false,
+          "reason": "precondition_fail:pick-up",
+          "response": "I need to reach (pred7 b2 b1) starting from pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2).\n\nTo get pred7, I need act4(?x,?y) which requires pred2(?x) and pred1(?y), producing pred7(?x,?y).\n\nSo I need act4(b2, b1), requiring pred2(b2) and pred1(b1).\n\npred1(b1) is already true initially. I need pred2(b2) - achieved via act3(b2), which requires pred1(b2), pred3(b2), pred5.\n\nLet's check initial st"
+        },
+        {
+          "instance_id": 6,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "put-down",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to achieve (pred7 b1 b2).\n\nOnly `act4` produces pred7, with precondition (pred2 ?x) and (pred1 ?y), producing (pred7 ?x ?y).\n\nSo I need pred2(b1) and pred1(b2) to perform act4(b1, b2).\n\nStarting state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2).\n\n**Step 1:** pick-up(b1) - needs pred1(b1), pred3(b1), pred5 - all true.\nEffect: not pred3(b1), not pred1(b1), not "
+        },
+        {
+          "instance_id": 7,
+          "renamed": [
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get from the initial state to achieving (pred7 b1 b2).\n\n**Initial state:** (clear b1) (clear b2) (pred5) (pred3 b1) (pred3 b2)\n\n**Goal:** (pred7 b1 b2)\n\nLet me trace through possible actions:\n\n1. **act3(b1)**: needs (clear b1), (pred3 b1), (pred5) - all true!\n   - Effect: removes (pred3 b1), (clear b1), (pred5); adds (pred2 b1)\n   - New state: (clear b2) (pred3 b"
+        },
+        {
+          "instance_id": 9,
+          "renamed": [
+            "clear",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get b1 on b2.\n\nStarting state: pred1(b1), pred1(b2), handempty, pred3(b1), pred3(b2)\n\nLooking at act4: precondition (holding ?x) (pred1 ?y), effect: on ?x ?y, not pred1(y), handempty, pred1(x)\n\nSo I need to hold b1, and have pred1(b2) true, then act4(b1, b2) gives on(b1,b2).\n\nTo hold b1, use act3(b1): precondition pred1(b1), pred3(b1), handempty - all true initially.\nEffect: not pred3(b1"
+        },
+        {
+          "instance_id": 10,
+          "renamed": [
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get pred7(b2, b1), meaning stack b2 on b1.\n\nStarting state: clear b1, clear b2, pred5, pred3 b1, pred3 b2.\n\nTo stack(b2, b1), I need pred2(b2) and clear(b1).\n\nTo get pred2(b2), I use act3(b2): requires clear(b2), pred3(b2), pred5 - all true initially.\n\nAfter act3(b2): not pred3(b2), not clear(b2), not pred5, pred2(b2).\n\nNow clear(b1) is still true, pred2(b2) is true. I can stack(b2, b1)."
+        },
+        {
+          "instance_id": 11,
+          "renamed": [
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get from the initial state to the goal (pred7 b1 b2).\n\nInitial state: (clear b2), (handempty), (pred7 b2 b1), (pred3 b1)\n\nGoal: (pred7 b1 b2)\n\nLet me trace through this.\n\nFirst, b1 is under b2 (pred7 b2 b1 means b2 is on b1). I need to unstack b2 from b1, then pick up b1, then stack b1 on b2.\n\nStep 1: act2 on (b2, b1) - requires (pred7 b2 b1), (clear b2), (handempty) - all true!\nEffect: "
+        },
+        {
+          "instance_id": 12,
+          "renamed": [
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to achieve (pred7 b2 b1) from the initial state.\n\n**Initial state:** clear b1, clear b2, pred5, pred3 b1, pred3 b2\n\n**Goal:** pred7 b2 b1\n\nLet me analyze act4, which is the only action that produces pred7:\n- act4(?x ?y): precondition (pred2 ?x) (clear ?y), effect: pred7 ?x ?y (and removes pred2 x, clear y; adds pred5, clear x)\n\nSo I need act4(b2, b1), which requires"
+        },
+        {
+          "instance_id": 16,
+          "renamed": [
+            "clear",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state where pred7(b1,b2) is true.\n\nLet me trace through the actions:\n\n- **act3(?x)**: needs pred1(x), pred3(x), handempty \u2192 gives pred2(x), removes pred1(x), pred3(x), handempty\n- **act4(?x,?y)**: needs pred2(x), pred1(y) \u2192 gives pred7(x,y), pred1(x), handempty; removes pred2(x), pred1(y)\n\nStarting state: pred1(b1), pred1(b2), pred3(b1), pred3(b2), handempt"
+        },
+        {
+          "instance_id": 17,
+          "renamed": [
+            "holding",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get b1 on b2, currently b2 is on b1.\n\nStarting state: clear(b2), handempty, on(b2,b1), pred3(b1)\n\nStep 1: Use act2 to remove b2 from b1.\n- act2(b2, b1): precondition on(b2,b1), clear(b2), handempty - all true.\n- effect: not on(b2,b1), not handempty, pred2(b2), clear(b1)\n\nNow: clear(b1), pred2(b2), pred3(b1), (no handempty)\n\nStep 2: I need handempty back. Use act1(b2) since pred2(b2) hold"
+        },
+        {
+          "instance_id": 19,
+          "renamed": [
+            "clear",
+            "holding",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get (on b2 b1) using act4, which requires pred2(x) and pred1(y), producing on(x,y).\n\nSo I need act4 with x=b2, y=b1: need pred2(b2) and pred1(b1).\n\nInitially: pred1(b1), pred1(b2), handempty, pred3(b1), pred3(b2).\n\nTo get pred2(b2), use act3 with x=b2: requires pred1(b2), pred3(b2), handempty - all true.\nEffect: not pred3(b2), not pred1(b2), not handempty, pred2(b2).\n\nAfter act3(b2): pre"
+        },
+        {
+          "instance_id": 20,
+          "renamed": [
+            "clear",
+            "handempty",
+            "on",
+            "ontable",
+            "pick-up"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to track the state carefully.\n\n**Initial state:** (pred1 b2), (pred5), (pred7 b2 b1), (pred3 b1)\n\n**Goal:** (pred7 b1 b2)\n\nLet me find a plan.\n\n**Step 1: unstack b2 b1**\n- Precondition: (pred7 b2 b1), (pred1 b2), (pred5) \u2014 all true \u2713\n- Effect: remove (pred7 b2 b1), remove (pred5), add (holding b2), add (pred1 b1)\n\nState now: (pred3 b1), (pred1 b1), (holding b2)\n\n**S"
+        },
+        {
+          "instance_id": 21,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "pick-up",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get pred7(b1, b2), which requires using stack(b1, b2).\n\nStack's precondition: pred2(b1) and pred1(b2).\n\nCurrently I have pred1(b1), pred1(b2), pred5, ontable(b1), ontable(b2).\n\nTo get pred2(b1), I can use act3(b1): requires pred1(b1), ontable(b1), pred5 - all satisfied.\n\nAfter act3(b1): not ontable(b1), not pred1(b1), not pred5, pred2(b1).\n\nNow I need pred1(b2) still true (it is, untouch"
+        },
+        {
+          "instance_id": 22,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to reach (pred7 b1 b2) from the initial state.\n\nInitial: (pred1 b1), (pred1 b2), (pred5), (pred3 b1), (pred3 b2)\n\nLooking at act4: parameters (?x ?y), precondition (pred2 ?x) (pred1 ?y), effect gives (pred7 ?x ?y). So I need pred2 b1 and pred1 b2 to get pred7 b1 b2.\n\npred1 b2 already holds. I need pred2 b1, which comes from act3 on b1 (needs pred1 b1, pred3 b1, pred5 - all true initially).\n"
+        },
+        {
+          "instance_id": 23,
+          "renamed": [
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "stack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get from the initial state to a state where pred7(b2,b1) holds.\n\n**Initial state:** clear(b1), handempty, pred7(b1,b2), pred3(b2)\n\n**Goal:** pred7(b2,b1)\n\nLet me trace through the actions:\n\n1. **unstack(b1,b2)**: requires pred7(b1,b2), clear(b1), handempty \u2014 all true!\n   - Effects: removes pred7(b1,b2), handempty; adds pred2(b1), clear(b2)\n   - New state: pred2(b"
+        },
+        {
+          "instance_id": 24,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get `on b1 b2` from the initial state.\n\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nGoal: on(b1, b2)\n\n**Analysis:**\n\nTo get `on(x,y)`, I need act4(x,y), which requires pred2(x) and pred1(y).\n\n- pred1(b2) is already true initially.\n- I need pred2(b1). To get pred2(b1), I use act3(b1), which requires pred1(b1), pred3(b1), pred5 \u2014 all true init"
+        },
+        {
+          "instance_id": 25,
+          "renamed": [
+            "clear",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get from the initial state to (pred7 b1 b2).\n\nInitial state: (pred1 b1), (pred1 b2), (handempty), (pred3 b1), (pred3 b2)\n\nGoal: (pred7 b1 b2)\n\nTo achieve pred7 via stack, I need: (holding ?x) and (pred1 ?y), then stack produces (pred7 ?x ?y).\n\nI want stack(b1, b2), which needs (holding b1) and (pred1 b2).\n\nTo get (holding b1), I can use act3(b1), which needs (pre"
+        },
+        {
+          "instance_id": 26,
+          "renamed": [
+            "clear",
+            "holding",
+            "on",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem:\n\n**Initial state:** pred1(b1), pred1(b2), handempty, ontable(b1), ontable(b2)\n\n**Goal:** pred7(b1, b2)\n\nTo achieve pred7(b1,b2), I need the `stack` action with x=b1, y=b2, which requires: pred2(b1) and pred1(b2).\n\npred1(b2) is already true. I need pred2(b1), which comes from `act3` on b1 (requires pred1(b1), ontable(b1), handempty - all true initially).\n\nAfter act3(b1): pr"
+        },
+        {
+          "instance_id": 27,
+          "renamed": [
+            "clear",
+            "handempty",
+            "on",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze this problem.\n\nInitial state: (pred1 b1), (pred5), (pred7 b1 b2), (ontable b2)\n\nGoal: (pred7 b2 b1)\n\nLet me think about the actions:\n- act3(?x): pre: pred1(x), ontable(x), pred5 \u2192 effect: not ontable(x), not pred1(x), not pred5, holding(x)\n- act1(?x): pre: holding(x) \u2192 effect: not holding(x), pred5, ontable(x), pred1(x)\n- act4(?x,?y): pre: holding(x), pred1(y) \u2192 effect: not "
+        },
+        {
+          "instance_id": 28,
+          "renamed": [
+            "handempty",
+            "on",
+            "ontable",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "(pick-up b1)\n(stack b1 b2)"
+        },
+        {
+          "instance_id": 31,
+          "renamed": [
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get from the initial state to (pred7 b1 b2).\n\nInitial state: clear(b1), clear(b2), pred5, pred3(b1), pred3(b2)\n\nGoal: pred7(b1, b2)\n\nTo achieve pred7(b1,b2), I need act4(b1,b2), which requires pred2(b1) and clear(b2).\n\nTo get pred2(b1), I need act3(b1), which requires clear(b1), pred3(b1), pred5 - all true initially!\n\nLet me trace through:\n\n1. **act3(b1)**: preco"
+        },
+        {
+          "instance_id": 32,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach the goal `(pred7 b2 b1)`.\n\n**Initial state:** pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\n**Analyzing act4** (the only action that produces pred7): needs pred2(x) and pred1(y), produces pred7(x,y). I want pred7(b2,b1), so x=b2, y=b1.\n\nI need: pred2(b2) and pred1(b1)\n\n**Getting pred2(b2):** use act3(b2), which needs pred1(b2), pred3(b2), pred5 - all t"
+        },
+        {
+          "instance_id": 33,
+          "renamed": [
+            "handempty",
+            "ontable",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to swap the stacking order: currently b1 is on b2, goal is b2 on b1.\n\nInitial state: (clear b1), (pred5), (on b1 b2), (pred3 b2)\n\nStep 1: Use act2 on b1,b2 (on b1 b2, clear b1, pred5 all true)\n- Effect: not(on b1 b2), not(pred5), holding b1, clear b2\n\nState now: holding b1, clear b2, pred3 b2\n\nStep 2: Use act4 with ?x=b1, ?y=b2 - but wait, I need b2 on b1, not b1 on b2 again. Let me reconsi"
+        },
+        {
+          "instance_id": 34,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state (pred7 b1 b2) from the initial state.\n\n**Initial state:** pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\n**Goal:** pred7(b1 b2)\n\nLet me trace through possible actions:\n\n1. **act3(b1)**: needs pred1(b1), pred3(b1), pred5 - all true!\n   - Effects: removes pred3(b1), pred1(b1), pred5; adds pred2(b1)\n   - New state: pred1(b2), pred3(b2), pred2(b1)\n\n2."
+        },
+        {
+          "instance_id": 36,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to achieve (pred7 b2 b1).\n\nStarting state: (pred1 b1), (pred1 b2), (pred5), (pred3 b1), (pred3 b2)\n\nTo get (pred7 b2 b1), I need to use `stack` with x=b2, y=b1, which requires (pred2 b2) and (pred1 b1).\n\nCurrently I have (pred1 b1) already. I need (pred2 b2).\n\nTo get (pred2 b2), I can use `act3` with x=b2, which requires (pred1 b2), (pred3 b2), (pred5) - all true in"
+        },
+        {
+          "instance_id": 37,
+          "renamed": [
+            "holding",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to get from (on b1 b2) to (on b2 b1).\n\nInitial state: clear b1, handempty, on b1 b2, pred3 b2\n\nStep 1: Use act2 to remove b1 from b2.\n- Precondition: on b1 b2, clear b1, handempty - all satisfied.\n- Effect: not on b1 b2, not handempty, pred2 b1, clear b2\n\nState now: pred2 b1, clear b2, pred3 b2, not handempty\n\nStep 2: Now I need handempty back and b1 clear, and use b2 somehow. Let's use act"
+        },
+        {
+          "instance_id": 41,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze the state space.\n\nInit: pred1(b1), pred1(b2), pred5, pred7(b1,b3), pred3(b2), pred3(b3)\n\nGoal: pred7(b1,b2)\n\nActions:\n- pick-up(x): pre pred1(x), pred3(x), pred5 \u2192 effect: -pred3(x), -pred1(x), -pred5, +pred2(x)\n- act1(x): pre pred2(x) \u2192 effect: -pred2(x), +pred5, +pred3(x), +pred1(x)\n- act4(x,y): pre pred2(x), pred1(y) \u2192 effect: -pred2(x), -pred1(y), +pred5, +pred7(x,y), +p"
+        }
+      ]
+    },
+    "1.0": {
+      "valid_plan": 0.8,
+      "wilson95": [
+        0.6269395261897257,
+        0.9049502189759876
+      ],
+      "reasons": {
+        "name_not_in_domain": 2,
+        "valid": 24,
+        "precondition_fail:pick-up": 3,
+        "goal_not_reached": 1
+      },
+      "records": [
+        {
+          "instance_id": 0,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": false,
+          "reason": "name_not_in_domain",
+          "response": "Looking at this problem, I need to reach (pred7 b2 b1) from the initial state.\n\nInitial state: (pred1 b1), (pred1 b2), (pred5), (pred3 b1), (pred3 b2)\n\nGoal: (pred7 b2 b1)\n\nTo get pred7, I need act4(?x ?y) which requires (pred2 ?x) and (pred1 ?y), producing (pred7 ?x ?y).\n\nI want pred7 b2 b1, so x=b2, y=b1. I need (pred2 b2) and (pred1 b1).\n\n(pred1 b1) is already true. I need to get (pred2 b2).\n\nT"
+        },
+        {
+          "instance_id": 1,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state (pred7 b2 b1) starting from:\n- pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nLet me trace through the actions:\n\nTo get pred7(b2,b1), I need act4(?x=b2, ?y=b1), which requires pred2(b2) and pred1(b1).\n\nCurrently pred1(b1) is true. I need pred2(b2).\n\nTo get pred2(b2), I can use act3(b2), which requires pred1(b2), pred3(b2), pred5 - all true initial"
+        },
+        {
+          "instance_id": 2,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze this problem.\n\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nGoal: pred7(b1,b2)\n\nLet me look at act4, which produces pred7(x,y): precondition pred2(x), pred1(y). Effect: pred1(x), pred7(x,y), pred5, removes pred2(x), pred1(y).\n\nSo I need pred2(b1) and pred1(b2) to do act4(b1,b2).\n\nCurrently pred1(b1), pred3(b1), pred5) - I can do act3(b1): precondition pr"
+        },
+        {
+          "instance_id": 4,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to reach pred7(b1,b2) starting from pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2).\n\nLooking at act4: precondition (pred2 ?x) (pred1 ?y), effect gives pred7(?x,?y). I need pred2(b1) and pred1(b2).\n\nTo get pred2(b1), use act3 with ?x=b1: precondition (pred1 b1)(pred3 b1)(pred5) - all true initially. Effect: not pred3(b1), not pred1(b1), not pred5, pred2(b1).\n\nSo after act3(b1): pred2(b1) "
+        },
+        {
+          "instance_id": 5,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state (pred7 b2 b1).\n\nInitial state: (pred1 b1), (pred1 b2), (pred5), (pred3 b1), (pred3 b2)\n\nTo get pred7, I need act4 with parameters (?x ?y) where pred2(?x) and pred1(?y) hold, producing pred7(?x,?y).\n\nI want pred7(b2, b1), so I need act4(b2, b1), requiring pred2(b2) and pred1(b1).\n\nTo get pred2(b2): use act3(b2), which requires pred1(b2), pred3(b2), pre"
+        },
+        {
+          "instance_id": 6,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to get from the initial state to (pred7 b1 b2).\n\n**Initial state:** pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\n**Goal:** pred7(b1 b2)\n\nLet me trace through the actions:\n\nTo get pred7(x y), I need act4(x,y) which requires pred2(x) and pred1(y).\n\nTo get pred2(b1), I can use act3(b1) which requires pred1(b1), pred3(b1), pred5 - all true initially!\n\n**Step 1: ac"
+        },
+        {
+          "instance_id": 7,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state `(pred7 b1 b2)`.\n\nInitial state: `(pred1 b1) (pred1 b2) (pred5) (pred3 b1) (pred3 b2)`\n\nTo get `pred7 b1 b2`, I need action `act4` with x=b1, y=b2, which requires `(pred2 b1)` and `(pred1 b2)`.\n\nI already have `(pred1 b2)`. I need `(pred2 b1)`, which comes from `act3` with x=b1, requiring `(pred1 b1) (pred3 b1) (pred5)` - all true initially.\n\nLet me t"
+        },
+        {
+          "instance_id": 9,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nGoal: pred7(b1,b2)\n\nTo get pred7(b1,b2), I need act4(b1,b2) which requires pred2(b1) and pred1(b2).\n\npred1(b2) is already true. I need pred2(b1).\n\nTo get pred2(b1), use act3(b1) which requires pred1(b1), pred3(b1), pred5 - all true initially.\n\nact3(b1): precondition pred1(b1), pred3(b1), pred5 - satisfied.\nEffect: not pred3("
+        },
+        {
+          "instance_id": 10,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nI need to reach pred7(b2, b1).\n\nLooking at act4(?x ?y): precondition pred2(x), pred1(y), effect gives pred7(x,y).\n\nSo I need act4(b2, b1), requiring pred2(b2) and pred1(b1).\n\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2).\n\nTo get pred2(b2): use act3(b2), requires pred1(b2), pred3(b2), pred5 - all true initially.\n\nact3(b2): effects: not pred3(b2), not pred1(b2), not pred5"
+        },
+        {
+          "instance_id": 11,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze the initial state and goal.\n\nInit: pred1(b2), pred5, pred7(b2,b1), pred3(b1)\nGoal: pred7(b1,b2)\n\nLet me think about what actions can do.\n\nact3(x): pre: pred1(x), pred3(x), pred5. effect: ~pred3(x), ~pred1(x), ~pred5, pred2(x)\n\nact1(x): pre: pred2(x). effect: ~pred2(x), pred5, pred3(x), pred1(x)\n\nact4(x,y): pre: pred2(x), pred1(y). effect: ~pred2(x), ~pred1(y), pred5, pred7(x"
+        },
+        {
+          "instance_id": 12,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze the state space.\n\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nGoal: pred7(b2,b1)\n\nTo get pred7(x,y) I need act4(x,y) which requires pred2(x) and pred1(y), produces pred7(x,y), pred1(x), pred5, removes pred2(x), pred1(y).\n\nSo I need act4(b2,b1): requires pred2(b2) and pred1(b1).\n\nTo get pred2(b2): act3(b2) requires pred1(b2), pred3(b2), pred5. We have al"
+        },
+        {
+          "instance_id": 16,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "I need to reach (pred7 b1 b2).\n\nLooking at act4: precondition (pred2 ?x) (pred1 ?y), effect gives (pred7 ?x ?y) along with others.\n\nSo I need pred2(b1) and pred1(b2) to apply act4(b1,b2).\n\nStarting state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2).\n\nTo get pred2(b1), I can use act3(b1): needs pred1(b1), pred3(b1), pred5 - all true!\nEffect: not pred3(b1), not pred1(b1), not pred5, pred2(b1)."
+        },
+        {
+          "instance_id": 17,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze the initial state and goal.\n\nInit: pred1(b2), pred5, pred7(b2,b1), pred3(b1)\nGoal: pred7(b1,b2)\n\nLet me figure out actions:\n- act3(x): pre: pred1(x), pred3(x), pred5. effect: ~pred3(x), ~pred1(x), ~pred5, pred2(x)\n- act1(x): pre: pred2(x). effect: ~pred2(x), pred5, pred3(x), pred1(x)\n- act4(x,y): pre: pred2(x), pred1(y). effect: ~pred2(x), ~pred1(y), pred5, pred7(x,y), pred1"
+        },
+        {
+          "instance_id": 19,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state with (pred7 b2 b1).\n\nStarting state: (pred1 b1) (pred1 b2) (pred5) (pred3 b1) (pred3 b2)\n\n**Goal analysis**: I need (pred7 b2 b1), which comes from act4 with x=b2, y=b1. This requires (pred2 b2) and (pred1 b1).\n\n**Getting (pred2 b2)**: Use act3 with x=b2, requires (pred1 b2), (pred3 b2), (pred5) - all true initially!\n\nLet's trace:\n\n1. **act3(b2)**: pr"
+        },
+        {
+          "instance_id": 20,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze this problem.\n\nInitial state: (pred1 b2), (pred5), (pred7 b2 b1), (pred3 b1)\n\nGoal: (pred7 b1 b2)\n\nLet me look at the actions:\n- act3(x): pre: pred1(x), pred3(x), pred5 \u2192 effects: \u00acpred3(x), \u00acpred1(x), \u00acpred5, pred2(x)\n- act1(x): pre: pred2(x) \u2192 effects: \u00acpred2(x), pred5, pred3(x), pred1(x)\n- act4(x,y): pre: pred2(x), pred1(y) \u2192 effects: \u00acpred2(x), \u00acpred1(y), pred5, pred7(x,"
+        },
+        {
+          "instance_id": 21,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach a state where `(pred7 b1 b2)` holds.\n\nInitial state: `(pred1 b1) (pred1 b2) (pred5) (pred3 b1) (pred3 b2)`\n\n**Goal:** `(pred7 b1 b2)`\n\nLet me trace through the actions:\n\n- **act4(?x,?y)**: needs `(pred2 ?x)` and `(pred1 ?y)`, produces `(pred7 ?x ?y)`. This is the key action to get pred7.\n\nTo use act4(b1,b2), I need `(pred2 b1)` and `(pred1 b2)`.\n\n`(pred1 b2"
+        },
+        {
+          "instance_id": 22,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": false,
+          "reason": "precondition_fail:pick-up",
+          "response": "Looking at this problem, I need to reach (pred7 b1 b2) starting from pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2).\n\nTo get pred7(b1,b2), I need act4(b1,b2), which requires pred2(b1) and pred1(b2).\n\nCurrently pred1(b2) is true. I need pred2(b1). To get pred2(b1), I use act3(b1), which needs pred1(b1), pred3(b1), pred5 - all true initially.\n\nLet me trace through:\n\n1. **act3(b1)**: pre: pred1(b1"
+        },
+        {
+          "instance_id": 23,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze the initial state and goal.\n\nInit: (pred1 b1), (pred5), (pred7 b1 b2), (pred3 b2)\nGoal: (pred7 b2 b1)\n\nLet's trace through actions.\n\n**act2(?x ?y)**: pre: pred7(x,y), pred1(x), pred5. Effect: not pred7(x,y), not pred5, pred2(x), pred1(y)\n\nTry act2(b1, b2): pre: pred7(b1,b2) \u2713, pred1(b1) \u2713, pred5 \u2713\nEffect: not pred7(b1,b2), not pred5, pred2(b1), pred1(b2)\n\nState now: pred1(b1"
+        },
+        {
+          "instance_id": 24,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state (pred7 b1 b2) from the initial state.\n\nInitial: (pred1 b1) (pred1 b2) (pred5) (pred3 b1) (pred3 b2)\n\nTo get (pred7 b1 b2), I need act4 with ?x=b1, ?y=b2, which requires (pred2 b1) and (pred1 b2).\n\nI have (pred1 b2) already. I need (pred2 b1), which comes from act3 on b1, requiring (pred1 b1), (pred3 b1), (pred5) - all true initially.\n\nLet me trace thr"
+        },
+        {
+          "instance_id": 25,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": false,
+          "reason": "precondition_fail:pick-up",
+          "response": "Looking at this problem, I need to reach state (pred7 b1 b2) from the initial state.\n\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nGoal: pred7(b1, b2)\n\nLet me analyze act4, which is the only action producing pred7:\n- act4(?x, ?y): precondition (pred2 ?x), (pred1 ?y); effect: pred7(?x,?y), pred1(?x), pred5, removes pred2(?x), pred1(?y)\n\nSo I need act4(b1, b2), which requires pr"
+        },
+        {
+          "instance_id": 26,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state where pred7(b1,b2) holds.\n\nStarting state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nTo get pred7(b1,b2), I need act4(b1,b2), which requires pred2(b1) and pred1(b2).\n\nCurrently pred1(b2) is true, so I need pred2(b1). To get pred2(b1), I can use act3(b1), which needs pred1(b1), pred3(b1), pred5 - all true initially.\n\nLet me trace through:\n\n1. "
+        },
+        {
+          "instance_id": 27,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me track the state carefully.\n\nInitial state: pred1(b1), pred5, pred7(b1,b2), pred3(b2)\n\nGoal: pred7(b2,b1)\n\nLet's look at actions:\n\nact3(x): pre: pred1(x), pred3(x), pred5. effect: ~pred3(x), ~pred1(x), ~pred5, pred2(x)\n\nact1(x): pre: pred2(x). effect: ~pred2(x), pred5, pred3(x), pred1(x)\n\nact4(x,y): pre: pred2(x), pred1(y). effect: ~pred2(x), ~pred1(y), pred5, pred7(x,y), pred1(x)\n\na"
+        },
+        {
+          "instance_id": 28,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": false,
+          "reason": "precondition_fail:pick-up",
+          "response": "Looking at this problem, I need to reach state (pred7 b1 b2) from the initial state.\n\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nGoal: pred7(b1, b2)\n\nTo get pred7(x,y), I need act4(x,y) which requires pred2(x) and pred1(y).\n\nSo I need pred2(b1) and pred1(b2) to use act4(b1, b2).\n\n- pred1(b2) is already true initially.\n- I need pred2(b1). To get pred2(b1), I can use act3(b1),"
+        },
+        {
+          "instance_id": 31,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nInitial state: pred1(b1), pred1(b2), pred5, pred3(b1), pred3(b2)\n\nGoal: pred7(b1,b2)\n\nLet me find a path. act4(x,y) needs pred2(x) and pred1(y), produces pred7(x,y).\n\nSo I need pred2(b1) and pred1(b2) to do act4(b1,b2).\n\npred1(b2) is already true initially. I need pred2(b1).\n\nTo get pred2(b1): act3(b1) needs pred1(b1), pred3(b1), pred5 - all true initially!\n\nact3(b1): removes pred3(b1), pr"
+        },
+        {
+          "instance_id": 32,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": false,
+          "reason": "name_not_in_domain",
+          "response": "Looking at this problem, I need to reach state (pred7 b2 b1).\n\nStarting state: (pred1 b1), (pred1 b2), (pred5), (pred3 b1), (pred3 b2)\n\nTo get (pred7 b2 b1), I need act4 with ?x=b2, ?y=b1, which requires (pred2 b2) and (pred1 b1).\n\n(pred1 b1) is already true. I need (pred2 b2).\n\nTo get (pred2 b2), I can use act3 with ?x=b2, which requires (pred1 b2), (pred3 b2), (pred5) - all true initially!\n\nLet "
+        },
+        {
+          "instance_id": 33,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze the initial state and goal.\n\nInit: (pred1 b1), (pred5), (pred7 b1 b2), (pred3 b2)\nGoal: (pred7 b2 b1)\n\nLet's trace through possible actions.\n\nAction act2(b1,b2): precondition (pred7 b1 b2), (pred1 b1), (pred5) - all true!\nEffect: not(pred7 b1 b2), not(pred5), pred2(b1), pred1(b2)\n\nState after: (pred1 b1)... wait pred1 b1 still true (not removed), pred3 b2 still true, pred2 b"
+        },
+        {
+          "instance_id": 34,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to reach state (pred7 b1 b2) starting from (pred1 b1), (pred1 b2), (pred5), (pred3 b1), (pred3 b2).\n\nTo get (pred7 ?x ?y), I need act4 with preconditions (pred2 ?x) and (pred1 ?y).\n\nSo I need (pred2 b1) and (pred1 b2) to use act4 with x=b1, y=b2.\n\nCurrently pred1 b2 is true. I need pred2 b1, which comes from act3 on b1 (needs pred1 b1, pred3 b1, pred5 - all true ini"
+        },
+        {
+          "instance_id": 36,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "Looking at this problem, I need to achieve `(pred7 b2 b1)`.\n\n**Analysis of act4:** `act4 ?x ?y` requires `(pred2 ?x)` and `(pred1 ?y)`, and produces `(pred7 ?x ?y)`. To get `(pred7 b2 b1)`, I need `?x=b2, ?y=b1`, so I need `(pred2 b2)` and `(pred1 b1)`.\n\n**Getting pred2 b2:** Use `act3 b2`, which requires `(pred1 b2)`, `(pred3 b2)`, `(pred5)` - all true in init. Effect: removes `pred3 b2`, `pred1 "
+        },
+        {
+          "instance_id": 37,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": false,
+          "reason": "goal_not_reached",
+          "response": "<think>\nLet me analyze the initial state: pred1(b1), pred5, pred7(b1,b2), pred3(b2)\n\nGoal: pred7(b2,b1)\n\nLet me trace through possible actions.\n\nInitial state: {pred1(b1), pred5, pred7(b1,b2), pred3(b2)}\n\nAvailable actions:\n- act3(x): pre: pred1(x), pred3(x), pred5. Need pred1(x) and pred3(x) for same x. We have pred1(b1), pred3(b2) - different x, so no.\n- act1(x): pre: pred2(x). We have no pred2 "
+        },
+        {
+          "instance_id": 41,
+          "renamed": [
+            "clear",
+            "handempty",
+            "holding",
+            "on",
+            "ontable",
+            "pick-up",
+            "put-down",
+            "stack",
+            "unstack"
+          ],
+          "valid": true,
+          "reason": "valid",
+          "response": "<think>\nLet me analyze the state space.\n\nInitial state: pred1(b1), pred1(b2), pred5, pred7(b1,b3), pred3(b2), pred3(b3)\n\nGoal: pred7(b1,b2)\n\nLet me think about each action:\n\nact3(?x): pre: pred1(x), pred3(x), pred5) -> not pred3(x), not pred1(x), not pred5, pred2(x)\n\nact1(?x): pre: pred2(x) -> not pred2(x), pred5, pred3(x), pred1(x)\n\nact4(?x,?y): pre: pred2(x), pred1(y) -> not pred2(x), not pred1("
+        }
+      ]
+    }
+  }
+}

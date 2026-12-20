@@ -1,0 +1,43 @@
+{
+  "model": "claude-haiku-5-5",
+  "absolute": {
+    "blocksworld": {
+      "n": 17,
+      "n_unparsed": 13,
+      "rho": 0.8908298474027818
+    },
+    "logistics": {
+      "n": 19,
+      "n_unparsed": 11,
+      "rho": 0.6669425729133899
+    },
+    "mystery_blocksworld": {
+      "n": 20,
+      "n_unparsed": 10,
+      "rho": 0.5085852383415632
+    }
+  },
+  "pairwise": {
+    "blocksworld": {
+      "n_instances": 60,
+      "n_pairs": 60,
+      "avg_comparisons_per_instance": 2.0,
+      "rho": 0.4493485824921926
+    },
+    "logistics": {
+      "n_instances": 60,
+      "n_pairs": 60,
+      "avg_comparisons_per_instance": 2.0,
+      "rho": 0.5986448503955171
+    },
+    "mystery_blocksworld": {
+      "n_instances": 60,
+      "n_pairs": 60,
+      "avg_comparisons_per_instance": 2.0,
+      "rho": 0.5291219802719284
+    }
+  },
+  "protocol": {
+    "n_support_examples": 20
+  }
+}

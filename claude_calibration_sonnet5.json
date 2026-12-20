@@ -1,0 +1,663 @@
+{
+  "model": "claude-sonnet-5",
+  "n_per_domain": 30,
+  "domains": {
+    "blocksworld": {
+      "n": 30,
+      "self_rho": 0.806473337179623,
+      "calib_point_biserial": 0.2540893287046326,
+      "calib_auc_failure": 0.6682692307692307,
+      "own_failure_rate": 0.13333333333333333,
+      "records": [
+        {
+          "instance_id": 81,
+          "self_difficulty": 18,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 90,
+          "self_difficulty": 8,
+          "n_steps": 6,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 71,
+          "self_difficulty": 3,
+          "n_steps": 0,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 68,
+          "self_difficulty": 3,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 104,
+          "self_difficulty": 3,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 31,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 132,
+          "self_difficulty": 25,
+          "n_steps": 10,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 54,
+          "self_difficulty": 3,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 108,
+          "self_difficulty": 8,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 47,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 79,
+          "self_difficulty": 3,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 26,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 139,
+          "self_difficulty": 12,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 1,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 106,
+          "self_difficulty": 3,
+          "n_steps": 4,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 61,
+          "self_difficulty": 3,
+          "n_steps": 2,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 183,
+          "self_difficulty": 35,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "empty_plan"
+        },
+        {
+          "instance_id": 64,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 98,
+          "self_difficulty": 5,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 32,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 18,
+          "self_difficulty": 2,
+          "n_steps": 0,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 69,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 7,
+          "self_difficulty": 3,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 62,
+          "self_difficulty": 3,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 66,
+          "self_difficulty": 3,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 83,
+          "self_difficulty": 3,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 0,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 50,
+          "self_difficulty": 3,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 4,
+          "self_difficulty": 2,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 121,
+          "self_difficulty": 15,
+          "n_steps": 8,
+          "own_success": true,
+          "reason": "valid"
+        }
+      ]
+    },
+    "logistics": {
+      "n": 30,
+      "self_rho": 0.11577833407478834,
+      "calib_point_biserial": NaN,
+      "calib_auc_failure": NaN,
+      "own_failure_rate": 1.0,
+      "records": [
+        {
+          "instance_id": 276,
+          "self_difficulty": 15,
+          "n_steps": 5,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 366,
+          "self_difficulty": 8,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 303,
+          "self_difficulty": 8,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 378,
+          "self_difficulty": 8,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 254,
+          "self_difficulty": 5,
+          "n_steps": 3,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 294,
+          "self_difficulty": 15,
+          "n_steps": 5,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 219,
+          "self_difficulty": 10,
+          "n_steps": 3,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 262,
+          "self_difficulty": 10,
+          "n_steps": 5,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 281,
+          "self_difficulty": 8,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 307,
+          "self_difficulty": 8,
+          "n_steps": 5,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 342,
+          "self_difficulty": 12,
+          "n_steps": 7,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 287,
+          "self_difficulty": 12,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 304,
+          "self_difficulty": 5,
+          "n_steps": 3,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 245,
+          "self_difficulty": 8,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 324,
+          "self_difficulty": 10,
+          "n_steps": 8,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 297,
+          "self_difficulty": 5,
+          "n_steps": 3,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 315,
+          "self_difficulty": 10,
+          "n_steps": 5,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 240,
+          "self_difficulty": 15,
+          "n_steps": 5,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 255,
+          "self_difficulty": 15,
+          "n_steps": 8,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 334,
+          "self_difficulty": 8,
+          "n_steps": 10,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 295,
+          "self_difficulty": 15,
+          "n_steps": 8,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 289,
+          "self_difficulty": 10,
+          "n_steps": 5,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 314,
+          "self_difficulty": 10,
+          "n_steps": 3,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 272,
+          "self_difficulty": 8,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 211,
+          "self_difficulty": 25,
+          "n_steps": 5,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 322,
+          "self_difficulty": 10,
+          "n_steps": 8,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 282,
+          "self_difficulty": 15,
+          "n_steps": 3,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 251,
+          "self_difficulty": 10,
+          "n_steps": 3,
+          "own_success": false,
+          "reason": "refusal"
+        },
+        {
+          "instance_id": 321,
+          "self_difficulty": 8,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        },
+        {
+          "instance_id": 345,
+          "self_difficulty": 12,
+          "n_steps": 8,
+          "own_success": false,
+          "reason": "arity:drive-truck(need 3 got 4)"
+        }
+      ]
+    },
+    "mystery_blocksworld": {
+      "n": 30,
+      "self_rho": 0.7212757024596532,
+      "calib_point_biserial": 0.6392815318221033,
+      "calib_auc_failure": 0.9166666666666666,
+      "own_failure_rate": 0.2,
+      "records": [
+        {
+          "instance_id": 457,
+          "self_difficulty": 25,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 465,
+          "self_difficulty": 18,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 462,
+          "self_difficulty": 25,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 490,
+          "self_difficulty": 35,
+          "n_steps": 6,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 512,
+          "self_difficulty": 35,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "empty_plan"
+        },
+        {
+          "instance_id": 519,
+          "self_difficulty": 25,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 413,
+          "self_difficulty": 18,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 453,
+          "self_difficulty": 10,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 443,
+          "self_difficulty": 25,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 564,
+          "self_difficulty": 62,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "empty_plan"
+        },
+        {
+          "instance_id": 558,
+          "self_difficulty": 62,
+          "n_steps": 6,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 460,
+          "self_difficulty": 25,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 534,
+          "self_difficulty": 62,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "empty_plan"
+        },
+        {
+          "instance_id": 587,
+          "self_difficulty": 35,
+          "n_steps": 6,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 410,
+          "self_difficulty": 12,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 515,
+          "self_difficulty": 45,
+          "n_steps": 6,
+          "own_success": false,
+          "reason": "empty_plan"
+        },
+        {
+          "instance_id": 541,
+          "self_difficulty": 62,
+          "n_steps": 4,
+          "own_success": false,
+          "reason": "empty_plan"
+        },
+        {
+          "instance_id": 552,
+          "self_difficulty": 62,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 574,
+          "self_difficulty": 62,
+          "n_steps": 4,
+          "own_success": false,
+          "reason": "empty_plan"
+        },
+        {
+          "instance_id": 479,
+          "self_difficulty": 18,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 444,
+          "self_difficulty": 45,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 478,
+          "self_difficulty": 35,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 464,
+          "self_difficulty": 18,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 469,
+          "self_difficulty": 25,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 423,
+          "self_difficulty": 10,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 500,
+          "self_difficulty": 25,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 434,
+          "self_difficulty": 10,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 405,
+          "self_difficulty": 8,
+          "n_steps": 2,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 516,
+          "self_difficulty": 38,
+          "n_steps": 6,
+          "own_success": true,
+          "reason": "valid"
+        },
+        {
+          "instance_id": 421,
+          "self_difficulty": 15,
+          "n_steps": 4,
+          "own_success": true,
+          "reason": "valid"
+        }
+      ]
+    }
+  }
+}

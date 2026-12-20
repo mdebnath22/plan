@@ -1,0 +1,43 @@
+{
+  "model": "claude-sonnet-5",
+  "absolute": {
+    "blocksworld": {
+      "n": 30,
+      "n_unparsed": 0,
+      "rho": 0.908833256743248
+    },
+    "logistics": {
+      "n": 30,
+      "n_unparsed": 0,
+      "rho": 0.8859067825983298
+    },
+    "mystery_blocksworld": {
+      "n": 30,
+      "n_unparsed": 0,
+      "rho": 0.8934762221544309
+    }
+  },
+  "pairwise": {
+    "blocksworld": {
+      "n_instances": 60,
+      "n_pairs": 60,
+      "avg_comparisons_per_instance": 2.0,
+      "rho": 0.5113546503608476
+    },
+    "logistics": {
+      "n_instances": 60,
+      "n_pairs": 60,
+      "avg_comparisons_per_instance": 2.0,
+      "rho": 0.6204609138967265
+    },
+    "mystery_blocksworld": {
+      "n_instances": 60,
+      "n_pairs": 60,
+      "avg_comparisons_per_instance": 2.0,
+      "rho": 0.6188093376478035
+    }
+  },
+  "protocol": {
+    "n_support_examples": 20
+  }
+}
