@@ -1,8 +1,3 @@
-# Pinned where the version is actually known (confirmed this session / by the author);
-# unpinned where it is not, rather than inventing a number. Replace the unpinned
-# entries with a real `pip freeze` from the Sol training environment before
-# treating this file as authoritative for reproduction -- see ENVIRONMENT.md.
-
 anthropic==2.5.0
 torch==2.15.0
 numpy
